@@ -1,0 +1,9 @@
+# Fake Data Platform — tested working requirements
+# Do NOT pin exact versions from the ChatGPT doc — several don't exist
+
+flask>=2.3.0
+moto[server]>=5.0.0       # NOTE: 5.x removed per-service arg from moto_server
+fakesnow[server]>=0.9.0   # [server] extra required for server mode
+mongomock>=4.3.0           # NOTE: 4.1.4 from original doc does not exist
+pymongo>=4.5.0             # NOTE: 4.5.1 from original doc does not exist
+hvac>=1.0.0                # real Vault SDK — for testing vault mock
