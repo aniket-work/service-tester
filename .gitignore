@@ -1,0 +1,33 @@
+# Build / distribution (recreated by build)
+target/
+distribution/
+out/
+build/
+*.jar
+!**/src/**/reference*.jar
+
+# SBT
+project/target/
+project/project/
+.bsp/
+.metals/
+.bloop/
+.sbt-launch.jar
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Logs / temp
+*.log
+*.tmp
+.cache/
+
+# Assembly / packaging (if used later)
+lib_managed/
+src_managed/
