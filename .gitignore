@@ -8,6 +8,8 @@ build/
 
 # SBT
 project/target/
+**/project/target/
+spark-etl-test/project/target/
 project/project/
 .bsp/
 .metals/
@@ -22,6 +24,14 @@ project/project/
 *.swp
 *.swo
 *~
+
+# Python (fake_server.py)
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
 
 # Logs / temp
 *.log
